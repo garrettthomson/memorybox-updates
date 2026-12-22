@@ -1,0 +1,4 @@
+{
+ "release": "{\"version\": \"1.0.1\", \"released\": \"2026-12-22\", \"notes\": \"A first update, to check that updates arrive. Nothing else changes.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.1/memorybox_1.0.1.zip\", \"sha256\": \"403ac8494aeaaa957bcb2c7515ad52e7956d9ec4dcdfcf567508b3fbf5d29df1\"}",
+ "signature": "PJzTQ0cA6P3kO1RzPtE/SVkedTv5eWuBDW1siO+NJtglRj4SaZWsDmSPOg3qjgHq6dvB/RDIrSxbdmG8buVpDg=="
+}
