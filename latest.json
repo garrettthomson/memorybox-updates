@@ -1,4 +1,4 @@
 {
- "release": "{\"version\": \"1.0.6\", \"released\": \"2026-12-23\", \"notes\": \"Put photos in order by dragging them or typing a number. Add from Photos shows full pictures. Songs in a memory stand out.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.6/memorybox_1.0.6.zip\", \"sha256\": \"cb5e737a5ae5680a36cd586d74e45cf8d9c708e91e0a3ee308d3e82cb7e24b8b\"}",
- "signature": "K5WRqxr1+GY7f9v526kjYyZhEbLUR4UgyFLzQr/mMXVnVIhDzGQ2Td+QXQeYdv7i5/KOu153hWNHE0CCyldYAw=="
+ "release": "{\"version\": \"1.0.7\", \"released\": \"2026-12-23\", \"notes\": \"Pages fold into sections, so there is less scrolling. Photos in a memory can show as a list with file names.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.7/memorybox_1.0.7.zip\", \"sha256\": \"e5936a316de7784f1e27f020b56ca4dad634cd6b1f3412f55047838582f929d7\"}",
+ "signature": "oRiZWdnB6pprx49QLeeAiBuYCTPo2F+jH+XNNoTrmLnJhqy9MZCu5522dEvmk7yuM3xAXY/g4m5/ym3gxi5bDw=="
 }
