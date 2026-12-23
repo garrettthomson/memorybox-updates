@@ -1,4 +1,4 @@
 {
- "release": "{\"version\": \"1.0.5\", \"released\": \"2026-12-23\", \"notes\": \"Music comes first on a memory's page. Voice intro is now a checkbox. Songs that were in the voice intro spot move to Music.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.5/memorybox_1.0.5.zip\", \"sha256\": \"c3105f07da630b4b362f4f0624f0bfdee2ac230fa3e5f98da24151cadb58979c\"}",
- "signature": "C2D2HO2SejsPxyTyJN2tJmsiW1XQ+cCCnX4uvjfWapEr90kTXmA/IC+nJgtfpqdABc8U+G64bVUKFRnjvtysCg=="
+ "release": "{\"version\": \"1.0.6\", \"released\": \"2026-12-23\", \"notes\": \"Put photos in order by dragging them or typing a number. Add from Photos shows full pictures. Songs in a memory stand out.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.6/memorybox_1.0.6.zip\", \"sha256\": \"cb5e737a5ae5680a36cd586d74e45cf8d9c708e91e0a3ee308d3e82cb7e24b8b\"}",
+ "signature": "K5WRqxr1+GY7f9v526kjYyZhEbLUR4UgyFLzQr/mMXVnVIhDzGQ2Td+QXQeYdv7i5/KOu153hWNHE0CCyldYAw=="
 }
