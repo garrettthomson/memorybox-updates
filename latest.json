@@ -1,4 +1,4 @@
 {
- "release": "{\"version\": \"1.0.1\", \"released\": \"2026-12-22\", \"notes\": \"A first update, to check that updates arrive. Nothing else changes.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.1/memorybox_1.0.1.zip\", \"sha256\": \"403ac8494aeaaa957bcb2c7515ad52e7956d9ec4dcdfcf567508b3fbf5d29df1\"}",
- "signature": "PJzTQ0cA6P3kO1RzPtE/SVkedTv5eWuBDW1siO+NJtglRj4SaZWsDmSPOg3qjgHq6dvB/RDIrSxbdmG8buVpDg=="
+ "release": "{\"version\": \"1.0.2\", \"released\": \"2026-12-23\", \"notes\": \"Settings now shows how much storage is left, and about how many more photos fit.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.2/memorybox_1.0.2.zip\", \"sha256\": \"150841f6497dbdd370520f630a9d800da3dc12209223f243e483932b212d82a7\"}",
+ "signature": "0jpn+uAm+KcZnxqi68Qi1gBmI/7P1XKbEFgx20ZyGmGFZJubUKcGNS5v4rfiIsJaA3nbxOhHjH56zTsOuRlEAA=="
 }
