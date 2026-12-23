@@ -1,4 +1,4 @@
 {
- "release": "{\"version\": \"1.0.2\", \"released\": \"2026-12-23\", \"notes\": \"Settings now shows how much storage is left, and about how many more photos fit.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.2/memorybox_1.0.2.zip\", \"sha256\": \"150841f6497dbdd370520f630a9d800da3dc12209223f243e483932b212d82a7\"}",
- "signature": "0jpn+uAm+KcZnxqi68Qi1gBmI/7P1XKbEFgx20ZyGmGFZJubUKcGNS5v4rfiIsJaA3nbxOhHjH56zTsOuRlEAA=="
+ "release": "{\"version\": \"1.0.3\", \"released\": \"2026-12-23\", \"notes\": \"Sound comes back by itself if the screen wasn't ready when the frame started, or was unplugged.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.3/memorybox_1.0.3.zip\", \"sha256\": \"23eccd22c15b42f9faa34d3291014a10a004ff8d955a0458487ec4985af5f7fc\"}",
+ "signature": "Qkiz6RX5McKIQdCkR8sEMqQZwQnfsJuk0Ceew5izTGOpgK8SfwqcF3KCEio0yhG3LxWBJVma0l2dKpURnkQoDQ=="
 }
