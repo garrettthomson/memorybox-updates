@@ -1,4 +1,4 @@
 {
- "release": "{\"version\": \"1.0.3\", \"released\": \"2026-12-23\", \"notes\": \"Sound comes back by itself if the screen wasn't ready when the frame started, or was unplugged.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.3/memorybox_1.0.3.zip\", \"sha256\": \"23eccd22c15b42f9faa34d3291014a10a004ff8d955a0458487ec4985af5f7fc\"}",
- "signature": "Qkiz6RX5McKIQdCkR8sEMqQZwQnfsJuk0Ceew5izTGOpgK8SfwqcF3KCEio0yhG3LxWBJVma0l2dKpURnkQoDQ=="
+ "release": "{\"version\": \"1.0.4\", \"released\": \"2026-12-23\", \"notes\": \"Memories no longer get stuck on the first photo, and each memory can have its own time per photo.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.4/memorybox_1.0.4.zip\", \"sha256\": \"63fade440dd5e25fe5b59cfa2f6b94b68acc11af2d9ae2a522fed63da2b271d2\"}",
+ "signature": "zg9bt2j74eLBbAVpgq0TpiYxLLTq3OWuD9yJLS5aGyVPliLG79KyRVeC16jYYPh8zM/oBzNg0woqUVq4z6nLDg=="
 }
