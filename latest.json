@@ -1,4 +1,4 @@
 {
- "release": "{\"version\": \"1.0.10\", \"released\": \"2026-12-25\", \"notes\": \"Finds photos that were added more than once, so you can delete the extra copies. Also adds a Shuffle button to each memory.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.10/memorybox_1.0.10.zip\", \"sha256\": \"c4a38cf4cc6c15c016264717f1980d2a1b6d190022222c054f3d302144b4b93b\"}",
- "signature": "Tm8j5mVSiGf4dBHEmKy3e1E3xFNIaWuim767VmwDhPfYiAKK4yMsSQ+ScJEiNuNMPi9qDwfjZkoAVq+1kDmRBw=="
+ "release": "{\"version\": \"1.0.11\", \"released\": \"2026-12-25\", \"notes\": \"Memory Box has a logo. All photos now folds up, and can show as a grid or as a list with file names.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.11/memorybox_1.0.11.zip\", \"sha256\": \"c534970a1f0f44921d6cb10c0066661cbd85c7c2d8d04f18c502a89cde35ec5d\"}",
+ "signature": "gyNMIrZxKhxzTTCrczeJaJoouhOofEjf8HEKx68BZubhrxZsHlsoj8OuLoNnJqz5p+E9DzX4yoBPf6Pp6q5DDw=="
 }
