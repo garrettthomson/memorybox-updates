@@ -1,4 +1,4 @@
 {
- "release": "{\"version\": \"1.0.7\", \"released\": \"2026-12-23\", \"notes\": \"Pages fold into sections, so there is less scrolling. Photos in a memory can show as a list with file names.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.7/memorybox_1.0.7.zip\", \"sha256\": \"e5936a316de7784f1e27f020b56ca4dad634cd6b1f3412f55047838582f929d7\"}",
- "signature": "oRiZWdnB6pprx49QLeeAiBuYCTPo2F+jH+XNNoTrmLnJhqy9MZCu5522dEvmk7yuM3xAXY/g4m5/ym3gxi5bDw=="
+ "release": "{\"version\": \"1.0.9\", \"released\": \"2026-12-25\", \"notes\": \"Shuffle a memory's photos: a new button in its Photos section plays them in a random order, with the cover still first.\", \"url\": \"https://raw.githubusercontent.com/garrettthomson/memorybox-updates/main/releases/1.0.9/memorybox_1.0.9.zip\", \"sha256\": \"398aed0851af53ddad75c725a7e05725258e6eb17cd0ea2b7a35ba50670c5e1a\"}",
+ "signature": "N2dhvoefyhhODgWDDZOM1lWMQCZ3qAKVi+qEVG9B9a+/Fop/8L9YwY5SG0boW4jQ/IO7XsX57WkxeJdVkKrrAQ=="
 }
